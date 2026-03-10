@@ -11,3 +11,6 @@ class RayosFotónicos(Arma.Arma):
 
     def grito(self):
         print('¡¡¡¡¡Rayos Fotónicos!!!!')
+    def activar_armamento():
+        print("Activando Rayos Fotónicos")
+
